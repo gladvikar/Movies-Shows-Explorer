@@ -32,8 +32,8 @@ movies-explorer/
 
 ## Run Locally
 ```bash
-git clone https://github.com/<your-username>/movies-explorer.git
-cd movies-explorer
+git clone https://github.com/gladvikar/Movies-Shows-Explorer.git
+cd Movies-Shows-Explorer
 pip install -r requirements.txt
 streamlit run app.py
 ```
